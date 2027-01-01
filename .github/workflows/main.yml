@@ -74,7 +74,7 @@ jobs:
         run: |
           choco install innosetup -y --no-progress
           $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
-          & $iscc "/DAppVersion=0.9.15" "/DSrc=$PWD\publish" pixy\installer\StreamLens.iss
+          & $iscc "/DAppVersion=0.9.16" "/DSrc=$PWD\publish" pixy\installer\StreamLens.iss
           if ($LASTEXITCODE -ne 0) { throw "Inno Setup falló" }
           Copy-Item pixy\installer\Output\StreamLens-Setup.exe StreamLens-Setup.exe
 
